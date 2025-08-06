@@ -1,0 +1,43 @@
+@use "home";
+@use "about";
+@use "skill";
+@use "contact";
+@use "projects.module";
+@use "certificates";
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+@import url("https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css");
+
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+/* Global responsive styles */
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Responsive font scaling */
+html {
+  font-size: 16px;
+  
+  @media (max-width: 768px) {
+    font-size: 15px;
+  }
+  
+  @media (max-width: 480px) {
+    font-size: 14px;
+  }
+}
+
+/* Improve touch targets on mobile */
+a, button, input, select, textarea {
+  @media (max-width: 768px) {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
